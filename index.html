@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diplomado Internacional - Practis</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Poppins for that modern, rounded look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #e5e7eb; /* Light gray background for desktop to frame the mobile view */
+        }
+        
+        /* Custom scrollbar for webkit to keep it looking clean */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+
+        /* FAB Desktop Positioning Fix */
+        @media (min-width: 640px) {
+            .fab-button {
+                left: calc(50% + 200px - 72px); /* Centered + half of container - button width/padding */
+            }
+        }
+    </style>
+</head>
+<body class="flex justify-center min-h-screen">
+
+    <!-- Mobile App Container -->
+    <main class="w-full max-w-[420px] bg-[#f8f9fc] min-h-screen relative shadow-2xl sm:my-8 sm:rounded-[2rem] overflow-hidden flex flex-col">
+        
+        <!-- Header Section -->
+        <header class="bg-gradient-to-b from-[#0055d4] to-[#0074ff] pt-10 pb-12 px-4 text-center">
+            <h2 class="text-white text-[17px] font-semibold tracking-wide">Diplomado Internacional</h2>
+            <h1 class="text-white text-2xl font-bold mt-1">Preparador Fisico</h1>
+        </header>
+
+        <!-- Main Card Section -->
+        <div class="px-5 -mt-6 relative z-10 flex-1">
+            <div class="bg-white rounded-[1.25rem] shadow-[0_4px_20px_rgba(0,0,0,0.06)] p-6 pt-8 pb-10 text-center">
+                
+                <!-- Student Info -->
+                <h2 class="text-[#1565d8] text-2xl font-bold uppercase tracking-wide mb-5">OSCAR ALEXIS MALUF</h2>
+                
+                <div class="space-y-1.5 text-[15px] text-gray-800">
+                    <p><span class="font-bold">DNI :</span> 28 583 195</p>
+                    <p><span class="font-bold">Inicio:</span> 15/04/2026</p>
+                    <p><span class="font-bold">Finalización:</span> 18/04/2026</p>
+                </div>
+
+                <!-- Modules Section -->
+                <div class="mt-10">
+                    <h3 class="text-[#1565d8] text-xl font-medium text-left mb-6">Módulos realizados</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- Module 1 -->
+                        <div class="text-left">
+                            <p class="text-[15px] text-gray-700 font-medium leading-snug mb-2.5">
+                                <span class="font-bold text-gray-800">1.-</span> Evaluación Física y Diagnóstico del Rendimiento
+                            </p>
+                            <div class="bg-[#4182d8] rounded-md text-white text-center py-2 text-[13px] font-bold tracking-widest shadow-sm">
+                                100% | APROBADO
+                            </div>
+                        </div>
+
+                        <!-- Module 2 -->
+                        <div class="text-left">
+                            <p class="text-[15px] text-gray-700 font-medium leading-snug mb-2.5">
+                                <span class="font-bold text-gray-800">2.-</span> Programación de Cargas y Capacidades Condicionales
+                            </p>
+                            <div class="bg-[#4182d8] rounded-md text-white text-center py-2 text-[13px] font-bold tracking-widest shadow-sm">
+                                100% | APROBADO
+                            </div>
+                        </div>
+
+                        <!-- Module 3 -->
+                        <div class="text-left">
+                            <p class="text-[15px] text-gray-700 font-medium leading-snug mb-2.5">
+                                <span class="font-bold text-gray-800">3.-</span> Preparación Física y Prevención Funcional
+                            </p>
+                            <div class="bg-[#4182d8] rounded-md text-white text-center py-2 text-[13px] font-bold tracking-widest shadow-sm">
+                                100% | APROBADO
+                            </div>
+                        </div>
+
+                        <!-- Module 4 -->
+                        <div class="text-left">
+                            <p class="text-[15px] text-gray-700 font-medium leading-snug mb-2.5">
+                                <span class="font-bold text-gray-800">4.-</span> Control Físico y Recuperación
+                            </p>
+                            <div class="bg-[#4182d8] rounded-md text-white text-center py-2 text-[13px] font-bold tracking-widest shadow-sm">
+                                100% | APROBADO
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Countries Section -->
+        <div class="bg-[#f8f9fc] py-10 text-center">
+            <h3 class="text-lg font-bold text-gray-800 mb-6">Países alcanzados</h3>
+            
+            <div class="flex justify-center gap-2.5 px-4 overflow-x-auto flex-nowrap pb-2">
+                <img src="https://flagcdn.com/w80/ni.png" alt="Nicaragua" class="w-[50px] h-[50px] rounded-full object-cover border-[1.5px] border-gray-200 shadow-sm flex-shrink-0">
+                <img src="https://flagcdn.com/w80/pe.png" alt="Perú" class="w-[50px] h-[50px] rounded-full object-cover border-[1.5px] border-gray-200 shadow-sm flex-shrink-0">
+                <img src="https://flagcdn.com/w80/co.png" alt="Colombia" class="w-[50px] h-[50px] rounded-full object-cover border-[1.5px] border-gray-200 shadow-sm flex-shrink-0">
+                <img src="https://flagcdn.com/w80/ec.png" alt="Ecuador" class="w-[50px] h-[50px] rounded-full object-cover border-[1.5px] border-gray-200 shadow-sm flex-shrink-0">
+                <img src="https://flagcdn.com/w80/ar.png" alt="Argentina" class="w-[50px] h-[50px] rounded-full object-cover border-[1.5px] border-gray-200 shadow-sm flex-shrink-0">
+                <img src="https://flagcdn.com/w80/py.png" alt="Paraguay" class="w-[50px] h-[50px] rounded-full object-cover border-[1.5px] border-gray-200 shadow-sm flex-shrink-0">
+                <img src="https://flagcdn.com/w80/cl.png" alt="Chile" class="w-[50px] h-[50px] rounded-full object-cover border-[1.5px] border-gray-200 shadow-sm flex-shrink-0">
+            </div>
+        </div>
+
+        <!-- Footer Section -->
+        <footer class="bg-[#1b202b] pt-10 pb-12 sm:rounded-b-[2rem]">
+            <h3 class="text-white text-center text-[15px] font-bold tracking-wide mb-6">Empresas colaboradoras</h3>
+            
+            <!-- Collaborative Companies Buttons -->
+            <div class="flex justify-center gap-4 mb-10 px-4">
+                <!-- PRACTIS SAC -->
+                <div class="bg-[#262b36] rounded-xl px-4 py-3 flex items-center justify-center shadow-md border border-gray-700/30">
+                    <div class="bg-[#d51a65] w-5 h-5 flex items-center justify-center rounded-[3px] mr-1.5">
+                        <span class="text-white text-[12px] font-bold">P</span>
+                    </div>
+                    <span class="text-white text-[13px] font-bold tracking-wider">RACTIS SAC</span>
+                </div>
+                
+                <!-- CRAPTICA -->
+                <div class="bg-[#262b36] rounded-xl px-4 py-3 flex items-center justify-center shadow-md border border-gray-700/30">
+                    <span class="text-white text-[13px] font-bold tracking-wider">CRA</span>
+                    <div class="bg-[#d51a65] w-5 h-5 flex items-center justify-center rounded-[3px] mx-1">
+                        <span class="text-white text-[12px] font-bold">P</span>
+                    </div>
+                    <span class="text-white text-[13px] font-bold tracking-wider">TICA</span>
+                </div>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="flex flex-col items-center gap-3.5 text-[#c1c4cb] text-[15px]">
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="globe" class="w-[18px] h-[18px]"></i>
+                    <span>Latinoamérica</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="phone" class="w-[18px] h-[18px]"></i>
+                    <span>Soporte: +51 971 474 358</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="mail" class="w-[18px] h-[18px]"></i>
+                    <span>soporte.practis@gmail.com</span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Floating Language Button -->
+        <button class="fab-button fixed sm:absolute bottom-6 right-6 bg-[#0062cc] text-white w-14 h-14 rounded-full flex items-center justify-center font-bold text-lg shadow-[0_4px_14px_rgba(0,98,204,0.4)] hover:bg-[#0050a8] transition-colors z-50">
+            ES
+        </button>
+
+    </main>
+
+    <!-- Initialize Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
